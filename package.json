@@ -1,0 +1,15 @@
+{
+  "name": "designtokens_ci",
+  "version": "1.0.0",
+  "description": "Design Tokens CI",
+  "main": "index.js",
+  "scripts": {
+    "build": "style-dictionary build"
+  }, 
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "style-dictionary": "^5.4.0"
+  }
+}
