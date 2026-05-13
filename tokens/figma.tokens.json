@@ -1,4 +1,13 @@
 {
+  "$metadata": {
+    "tokenSetOrder": [
+      "color",
+      "font",
+      "coleção de variáveis",
+      "typography"
+    ]
+  },
+  "$themes": [],
   "color": {
     "black": {
       "description": "",
